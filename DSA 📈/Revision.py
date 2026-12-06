@@ -8,7 +8,6 @@ for i in range(0,len(values)):
 class Stack :
     def __init__(self):
         self.s = []
-    
     def length(self):
         return len(self.s)
     
