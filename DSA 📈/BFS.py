@@ -16,7 +16,6 @@ class Graph :
         visited = [False] * self.size
         queue = deque([source])
         visited[source] = True
-
         while(queue): # means queue is not equal to None
             v = queue.popleft()
             print(v,end = " ")
